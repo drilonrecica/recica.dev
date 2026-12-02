@@ -597,9 +597,9 @@
 								{activePattern.weaknesses[0]}
 							</p>
 							<div class="flex flex-wrap gap-2">
-								<span class="score-pill"
-									>Resistance {activePattern.criteriaScores.childResistance}</span
-								>
+								<span class="score-pill">
+									Resistance {activePattern.criteriaScores.childResistance}
+								</span>
 								<span class="score-pill">Access {activePattern.criteriaScores.accessibility}</span>
 								<span class="score-pill">Speed {activePattern.criteriaScores.speed}</span>
 							</div>

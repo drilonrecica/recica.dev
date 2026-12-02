@@ -41,8 +41,10 @@
 					<a
 						href={resolve('/')}
 						class="nav-chip shrink-0"
-						aria-current={isHome ? 'page' : undefined}>Home</a
+						aria-current={isHome ? 'page' : undefined}
 					>
+						Home
+					</a>
 					<a href={resolve('/#experiments')} class="nav-chip shrink-0">Notebook</a>
 					<a href={resolve('/#about')} class="nav-chip shrink-0">Policy</a>
 				{/if}
