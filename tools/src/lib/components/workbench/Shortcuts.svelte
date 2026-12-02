@@ -96,8 +96,10 @@
 					type="button"
 					class="button-base button-ghost"
 					aria-label="Close shortcuts"
-					onclick={onclose}>Close</button
+					onclick={onclose}
 				>
+					Close
+				</button>
 			</div>
 			<div class="dialog__body">
 				{#if toolShortcuts.length}

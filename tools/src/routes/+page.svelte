@@ -205,9 +205,9 @@
 					bind:value={query}
 					aria-describedby="index-count"
 				/>
-				<span class="field__help" id="index-count"
-					>{filteredTools.length} tool{filteredTools.length === 1 ? '' : 's'} available</span
-				>
+				<span class="field__help" id="index-count">
+					{filteredTools.length} tool{filteredTools.length === 1 ? '' : 's'} available
+				</span>
 			</label>
 		</div>
 
@@ -296,9 +296,9 @@
 			<ul>
 				{#each resources as resource (resource.href)}
 					<li>
-						<svelte:element this={'a'} href={resource.href} target="_blank" rel="noreferrer"
-							>{resource.label}</svelte:element
-						>
+						<svelte:element this={'a'} href={resource.href} target="_blank" rel="noreferrer">
+							{resource.label}
+						</svelte:element>
 						<span class="tool-code"> · off-site</span><br />{resource.description}
 					</li>
 				{/each}

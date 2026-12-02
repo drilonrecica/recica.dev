@@ -172,8 +172,10 @@
 						this={'a'}
 						href={currentTool.reference.href}
 						target="_blank"
-						rel="noreferrer">{currentTool.reference.label}</svelte:element
+						rel="noreferrer"
 					>
+						{currentTool.reference.label}
+					</svelte:element>
 				</p>
 				<p class="mt-2">
 					Substantively reviewed <time datetime={currentTool.reviewedOn}>29 July 2026</time>.

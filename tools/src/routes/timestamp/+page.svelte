@@ -102,12 +102,16 @@
 >
 	{#snippet actions()}
 		<div class="seg" role="group" aria-label="Conversion mode">
-			<button type="button" aria-pressed={mode === 'timestamp'} onclick={() => setMode('timestamp')}
-				>Timestamp → Date</button
+			<button
+				type="button"
+				aria-pressed={mode === 'timestamp'}
+				onclick={() => setMode('timestamp')}
 			>
-			<button type="button" aria-pressed={mode === 'date'} onclick={() => setMode('date')}
-				>Date → Timestamp</button
-			>
+				Timestamp → Date
+			</button>
+			<button type="button" aria-pressed={mode === 'date'} onclick={() => setMode('date')}>
+				Date → Timestamp
+			</button>
 		</div>
 		<button type="button" class="button-base button-primary" onclick={convert}>Convert</button>
 		<button type="button" class="button-base button-ghost" onclick={fillNow}>Now</button>
@@ -131,8 +135,10 @@
 						<button
 							type="button"
 							aria-pressed={unit === option}
-							onclick={() => (unit = option as TimestampUnit)}>{option}</button
+							onclick={() => (unit = option as TimestampUnit)}
 						>
+							{option}
+						</button>
 					{/each}
 				</div>
 			</div>
@@ -151,11 +157,17 @@
 					<button
 						type="button"
 						aria-pressed={timezone === 'local'}
-						onclick={() => setTimezone('local')}>Local</button
+						onclick={() => setTimezone('local')}
 					>
-					<button type="button" aria-pressed={timezone === 'utc'} onclick={() => setTimezone('utc')}
-						>UTC</button
+						Local
+					</button>
+					<button
+						type="button"
+						aria-pressed={timezone === 'utc'}
+						onclick={() => setTimezone('utc')}
 					>
+						UTC
+					</button>
 				</div>
 			</div>
 		{/if}

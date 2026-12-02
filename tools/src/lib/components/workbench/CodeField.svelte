@@ -208,9 +208,9 @@
 		<div class="codefield__text">
 			{#if overlay.length}
 				<div class="codefield__overlay" bind:this={overlayEl} aria-hidden="true">
-					{#each overlay as segment, index (index)}{#if segment.mark}<mark title={segment.mark}
-								>{segment.text}</mark
-							>{:else}{segment.text}{/if}{/each}
+					{#each overlay as segment, index (index)}{#if segment.mark}<mark title={segment.mark}>
+								{segment.text}
+							</mark>{:else}{segment.text}{/if}{/each}
 				</div>
 			{/if}
 			<textarea
@@ -229,8 +229,7 @@
 				aria-invalid={shownError ? 'true' : undefined}
 				oninput={handleInput}
 				{onkeydown}
-				onscroll={syncScroll}
-			></textarea>
+				onscroll={syncScroll}></textarea>
 			{#if dragging}
 				<div class="codefield__drop">Drop to load the file</div>
 			{/if}

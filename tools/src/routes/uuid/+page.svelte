@@ -58,12 +58,12 @@
 >
 	{#snippet actions()}
 		<div class="seg" role="group" aria-label="Version">
-			<button type="button" aria-pressed={version === 'v4'} onclick={() => chooseVersion('v4')}
-				>v4</button
-			>
-			<button type="button" aria-pressed={version === 'v7'} onclick={() => chooseVersion('v7')}
-				>v7</button
-			>
+			<button type="button" aria-pressed={version === 'v4'} onclick={() => chooseVersion('v4')}>
+				v4
+			</button>
+			<button type="button" aria-pressed={version === 'v7'} onclick={() => chooseVersion('v7')}>
+				v7
+			</button>
 		</div>
 		<button type="button" class="button-base button-primary" onclick={regenerate}>Generate</button>
 	{/snippet}

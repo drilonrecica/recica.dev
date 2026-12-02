@@ -12,8 +12,10 @@
 				? ''
 				: side === 'left'
 					? 'diff__token--removed'
-					: 'diff__token--added'}>{token.value}</span
+					: 'diff__token--added'}
 		>
+			{token.value}
+		</span>
 	{/each}
 </span>
 

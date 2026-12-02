@@ -75,9 +75,9 @@
 	]}
 >
 	{#snippet actions()}
-		<button type="button" class="button-base button-primary" onclick={refreshPassword}
-			>Regenerate</button
-		>
+		<button type="button" class="button-base button-primary" onclick={refreshPassword}>
+			Regenerate
+		</button>
 	{/snippet}
 
 	<div class="workbench__pane">

@@ -98,9 +98,9 @@
 	{#snippet actions()}
 		<div class="seg" role="group" aria-label="Format">
 			{#each formats as [id, label] (id)}
-				<button type="button" aria-pressed={format === id} onclick={() => seedInput(id)}
-					>{label}</button
-				>
+				<button type="button" aria-pressed={format === id} onclick={() => seedInput(id)}>
+					{label}
+				</button>
 			{/each}
 		</div>
 		<button type="button" class="button-base button-primary" onclick={generate}>Generate</button>
@@ -120,11 +120,13 @@
 				type="button"
 				class="button-base button-secondary"
 				onclick={downloadSvg}
-				disabled={!svg}>Download SVG</button
+				disabled={!svg}
 			>
-			<button type="button" class="button-base button-ghost" onclick={downloadPng} disabled={!svg}
-				>Download PNG</button
-			>
+				Download SVG
+			</button>
+			<button type="button" class="button-base button-ghost" onclick={downloadPng} disabled={!svg}>
+				Download PNG
+			</button>
 		</div>
 	</div>
 
