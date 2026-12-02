@@ -1,13 +1,12 @@
 {
   "extends": "astro/tsconfigs/strict",
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@/components/*": ["src/components/*"],
-      "@/layouts/*": ["src/layouts/*"],
-      "@/assets/*": ["src/assets/*"],
-      "@/lib/*": ["src/lib/*"],
-      "@/scripts/*": ["src/scripts/*"]
+      "@/components/*": ["./src/components/*"],
+      "@/layouts/*": ["./src/layouts/*"],
+      "@/assets/*": ["./src/assets/*"],
+      "@/lib/*": ["./src/lib/*"],
+      "@/scripts/*": ["./src/scripts/*"]
     }
   },
   "include": [".astro/types.d.ts", "**/*"],
