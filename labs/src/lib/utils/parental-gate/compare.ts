@@ -1,5 +1,5 @@
-import type { CriterionKey, ParentalGatePattern } from '$lib/types/parental-gate';
-import { criteriaMeta } from '$lib/data/parental-gate/criteria';
+import type { CriterionKey, ParentalGatePattern } from '#lib/types/parental-gate.ts';
+import { criteriaMeta } from '#lib/data/parental-gate/criteria.ts';
 
 export function sortPatternsByCriterion(
 	patterns: readonly ParentalGatePattern[],

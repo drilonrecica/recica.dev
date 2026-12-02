@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { experiments, featuredExperiments, liveExperimentCount } from '$lib/data/experiments';
+import { experiments, featuredExperiments, liveExperimentCount } from '#lib/data/experiments.ts';
 
 describe('experiment manifest', () => {
 	it('publishes one routed study and one non-routed research note', () => {

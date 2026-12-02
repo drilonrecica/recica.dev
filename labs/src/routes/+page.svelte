@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import ExperimentCard from '$lib/components/experiments/ExperimentCard.svelte';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
-	import { featuredExperiments, liveExperimentCount } from '$lib/data/experiments';
+	import ExperimentCard from '#lib/components/experiments/ExperimentCard.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
+	import { featuredExperiments, liveExperimentCount } from '#lib/data/experiments.ts';
 	import {
 		buildCollectionPageSchema,
 		buildItemListSchema,
 		buildPersonSchema,
 		buildWebsiteSchema
-	} from '$lib/utils/seo';
+	} from '#lib/utils/seo.ts';
 
 	const title = 'Research Notebook — Product and UX Experiments by Drilon Reçica';
 	const description =
@@ -56,6 +56,7 @@
 					>
 						Product questions, tested in public.
 					</h1>
+
 					<p class="max-w-3xl text-lg leading-8 text-[var(--ink-soft)] sm:text-xl">
 						A selective record of interaction studies, decision tools, and product hypotheses.
 						Published work is usable now; unfinished thinking stays visibly unfinished.
@@ -64,7 +65,8 @@
 
 				<div class="flex flex-wrap gap-3">
 					<a href="#experiments" class="button-base button-primary">Read the notebook</a>
-					<a href={resolve('/parental-gate-lab')} class="button-base button-secondary">
+
+					<a href={resolve('parental-gate-lab')} class="button-base button-secondary">
 						Open Study 01
 					</a>
 				</div>

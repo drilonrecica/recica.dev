@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { parentalGateCopy } from '$lib/data/parental-gate/copy';
+	import { parentalGateCopy } from '#lib/data/parental-gate/copy.ts';
 
 	const quickStartLinks = [
 		{

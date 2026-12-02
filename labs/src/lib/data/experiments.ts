@@ -1,4 +1,4 @@
-import type { ExperimentDefinition } from '$lib/types/experiments';
+import type { ExperimentDefinition } from '#lib/types/experiments.ts';
 
 export const experiments: ExperimentDefinition[] = [
 	{

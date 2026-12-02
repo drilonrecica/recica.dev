@@ -1,4 +1,4 @@
-import type { ParentalGatePattern } from '$lib/types/parental-gate';
+import type { ParentalGatePattern } from '#lib/types/parental-gate.ts';
 
 export const parentalGatePatterns: ParentalGatePattern[] = [
 	{

@@ -1,7 +1,7 @@
 <script lang="ts">
 	/* eslint-disable svelte/valid-prop-names-in-kit-pages */
 	import { resolve } from '$app/paths';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
 
 	let {
 		error,
@@ -37,7 +37,8 @@
 
 			<div class="flex flex-wrap gap-3">
 				<a href={resolve('/')} class="button-base button-primary">Back to Labs</a>
-				<a href={resolve('/parental-gate-lab')} class="button-base button-secondary">
+
+				<a href={resolve('parental-gate-lab')} class="button-base button-secondary">
 					Open Parental Gate Lab
 				</a>
 			</div>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
 </script>
 
 <SeoHead
@@ -24,7 +24,8 @@
 			</p>
 			<div class="flex flex-wrap gap-3">
 				<a href={resolve('/')} class="button-base button-primary">Back to Labs</a>
-				<a href={resolve('/parental-gate-lab')} class="button-base button-secondary">
+
+				<a href={resolve('parental-gate-lab')} class="button-base button-secondary">
 					Open Parental Gate Lab
 				</a>
 			</div>

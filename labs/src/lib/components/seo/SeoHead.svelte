@@ -5,8 +5,8 @@
 		serializeJsonLd,
 		siteName,
 		siteTagline
-	} from '$lib/utils/seo';
-	import { INDEXING_ENABLED, SITE_ORIGIN } from '$lib/utils/site-indexing';
+	} from '#lib/utils/seo.ts';
+	import { INDEXING_ENABLED, SITE_ORIGIN } from '#lib/utils/site-indexing.ts';
 
 	export let title: string;
 	export let description: string;

@@ -1,15 +1,15 @@
-import { parentalGatePatternMap, parentalGatePatterns } from '$lib/data/parental-gate/patterns';
+import { parentalGatePatternMap, parentalGatePatterns } from '#lib/data/parental-gate/patterns.ts';
 import {
 	collectRuleEntries,
 	fitsFrequency,
 	fitsRisk,
 	recommendationQuestions
-} from '$lib/data/parental-gate/recommendationRules';
+} from '#lib/data/parental-gate/recommendationRules.ts';
 import type {
 	ParentalGatePattern,
 	RecommendationAnswers,
 	RecommendationResult
-} from '$lib/types/parental-gate';
+} from '#lib/types/parental-gate.ts';
 
 export function isRecommendationComplete(answers: RecommendationAnswers): boolean {
 	return recommendationQuestions.every((question) => Boolean(answers[question.id]));

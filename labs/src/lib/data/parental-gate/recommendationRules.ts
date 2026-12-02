@@ -4,7 +4,7 @@ import type {
 	RecommendationQuestion,
 	RiskFit,
 	FrequencyFit
-} from '$lib/types/parental-gate';
+} from '#lib/types/parental-gate.ts';
 
 interface QuestionRule {
 	answerWeights: Record<string, Partial<Record<ParentalGatePattern['id'], number>>>;

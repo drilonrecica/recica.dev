@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { criteriaKeys } from '$lib/types/parental-gate';
+import { criteriaKeys } from '#lib/types/parental-gate.ts';
 import { parentalGatePatterns } from './patterns';
 
 test('ships exactly six parental gate patterns for v1', () => {

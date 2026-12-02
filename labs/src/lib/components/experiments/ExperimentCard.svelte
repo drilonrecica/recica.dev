@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import type { ExperimentDefinition } from '$lib/types/experiments';
+	import type { ExperimentDefinition } from '#lib/types/experiments.ts';
 
 	export let experiment: ExperimentDefinition;
 	export let featured = false;

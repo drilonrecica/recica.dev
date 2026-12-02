@@ -1,16 +1,16 @@
 <script lang="ts">
-	import ParentalGateGuidance from '$lib/components/parental-gate/ParentalGateGuidance.svelte';
-	import ParentalGateIntro from '$lib/components/parental-gate/ParentalGateIntro.svelte';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
-	import { criteriaMeta } from '$lib/data/parental-gate/criteria';
-	import { parentalGateFaq } from '$lib/data/parental-gate/faq';
-	import { parentalGatePatterns } from '$lib/data/parental-gate/patterns';
-	import { recommendationQuestions } from '$lib/data/parental-gate/recommendationRules';
-	import { sortPatternsByCriterion } from '$lib/utils/parental-gate/compare';
+	import ParentalGateGuidance from '#lib/components/parental-gate/ParentalGateGuidance.svelte';
+	import ParentalGateIntro from '#lib/components/parental-gate/ParentalGateIntro.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
+	import { criteriaMeta } from '#lib/data/parental-gate/criteria.ts';
+	import { parentalGateFaq } from '#lib/data/parental-gate/faq.ts';
+	import { parentalGatePatterns } from '#lib/data/parental-gate/patterns.ts';
+	import { recommendationQuestions } from '#lib/data/parental-gate/recommendationRules.ts';
+	import { sortPatternsByCriterion } from '#lib/utils/parental-gate/compare.ts';
 	import {
 		buildRecommendation,
 		isRecommendationComplete
-	} from '$lib/utils/parental-gate/recommendation';
+	} from '#lib/utils/parental-gate/recommendation.ts';
 	import {
 		buildBreadcrumbSchema,
 		buildFaqSchema,
@@ -18,12 +18,12 @@
 		buildWebApplicationSchema,
 		buildWebPageSchema,
 		buildWebsiteSchema
-	} from '$lib/utils/seo';
+	} from '#lib/utils/seo.ts';
 	import type {
 		CriterionKey,
 		RecommendationAnswers,
 		RecommendationResult
-	} from '$lib/types/parental-gate';
+	} from '#lib/types/parental-gate.ts';
 	import { onDestroy } from 'svelte';
 
 	const title = 'Parental Gate Lab — Compare UX Patterns for Kids & Family Apps';

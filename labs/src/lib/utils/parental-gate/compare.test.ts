@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest';
-import { parentalGatePatterns } from '$lib/data/parental-gate/patterns';
+import { parentalGatePatterns } from '#lib/data/parental-gate/patterns.ts';
 import { sortPatternsByCriterion } from './compare';
 
 test('sorts child resistance from strongest to weakest', () => {

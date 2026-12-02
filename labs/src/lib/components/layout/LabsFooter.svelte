@@ -19,12 +19,17 @@
 
 				<div class="grid gap-3 text-sm text-[var(--ink-soft)] sm:grid-cols-2">
 					<a href="https://recica.dev" class="footer-link">recica.dev</a>
+
 					<a href="https://tools.recica.dev" class="footer-link">tools.recica.dev</a>
-					<a href={resolve('/parental-gate-lab')} class="footer-link">Parental Gate Lab</a>
+
+					<a href={resolve('parental-gate-lab')} class="footer-link">Parental Gate Lab</a>
+
 					<a href="https://github.com/drilonrecica" class="footer-link" rel="noreferrer">GitHub</a>
+
 					<a href="https://www.linkedin.com/in/drilonrecica" class="footer-link" rel="noreferrer">
 						LinkedIn
 					</a>
+
 					<a href="mailto:hi@recica.dev" class="footer-link">Email</a>
 				</div>
 			</div>

@@ -45,8 +45,10 @@
 					>
 						Home
 					</a>
-					<a href={resolve('/#experiments')} class="nav-chip shrink-0">Notebook</a>
-					<a href={resolve('/#about')} class="nav-chip shrink-0">Policy</a>
+
+					<a href={resolve('#experiments')} class="nav-chip shrink-0">Notebook</a>
+
+					<a href={resolve('#about')} class="nav-chip shrink-0">Policy</a>
 				{/if}
 			</nav>
 

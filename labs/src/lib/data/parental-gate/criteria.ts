@@ -1,4 +1,4 @@
-import type { CriterionKey } from '$lib/types/parental-gate';
+import type { CriterionKey } from '#lib/types/parental-gate.ts';
 
 export const criteriaMeta: Array<{
 	key: CriterionKey;

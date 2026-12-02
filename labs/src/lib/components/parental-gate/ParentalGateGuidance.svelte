@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { parentalGateCopy } from '$lib/data/parental-gate/copy';
-	import { parentalGateFaq } from '$lib/data/parental-gate/faq';
-	import { parentalGatePatterns } from '$lib/data/parental-gate/patterns';
+	import { parentalGateCopy } from '#lib/data/parental-gate/copy.ts';
+	import { parentalGateFaq } from '#lib/data/parental-gate/faq.ts';
+	import { parentalGatePatterns } from '#lib/data/parental-gate/patterns.ts';
 
 	const implementationThemes = [
 		'Model gate state explicitly: idle, in progress, success, failure, and reset.',
