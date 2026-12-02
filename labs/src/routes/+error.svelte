@@ -3,10 +3,13 @@
 	import { resolve } from '$app/paths';
 	import SeoHead from '$lib/components/seo/SeoHead.svelte';
 
-	let { error, status } = $props<{
+	let {
+		error,
+		status
+	}: {
 		error: Error | { message?: string };
 		status: number;
-	}>();
+	} = $props();
 
 	const title = $derived(status === 404 ? 'Lab not found' : 'Something went wrong');
 	const description = $derived(
