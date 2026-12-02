@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { transformUrl } from '$lib/tools/url';
+import { transformUrl } from '#lib/tools/url.ts';
 
 describe('url tools', () => {
 	it('encodes full urls without over-encoding separators', () => {

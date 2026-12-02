@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { extractJsonError, formatJson, minifyJson, validateJson } from '$lib/tools/json';
+import { extractJsonError, formatJson, minifyJson, validateJson } from '#lib/tools/json.ts';
 
 describe('json tools', () => {
 	it('formats valid json', () => {

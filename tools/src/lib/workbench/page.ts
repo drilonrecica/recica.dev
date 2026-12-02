@@ -1,5 +1,5 @@
-import { takeHandoff } from '$lib/workbench/handoff';
-import { registerShortcut, type ShortcutDefinition } from '$lib/workbench/keyboard';
+import { takeHandoff } from '#lib/workbench/handoff.ts';
+import { registerShortcut, type ShortcutDefinition } from '#lib/workbench/keyboard.ts';
 
 export type ToolShortcut = Omit<ShortcutDefinition, 'scope'>;
 

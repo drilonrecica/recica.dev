@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildDiffModel } from '$lib/tools/diff';
+import { buildDiffModel } from '#lib/tools/diff.ts';
 
 describe('diff tools', () => {
 	it('returns empty output when both sides are empty', () => {

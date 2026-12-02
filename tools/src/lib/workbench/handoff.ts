@@ -1,5 +1,5 @@
-import { tools } from '$lib/constants/tools';
-import type { ToolDefinition } from '$lib/types/tool';
+import { tools } from '#lib/constants/tools.ts';
+import type { ToolDefinition } from '#lib/types/tool.ts';
 
 /**
  * In-memory hand-off between tools.

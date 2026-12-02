@@ -1,6 +1,6 @@
 <script lang="ts">
-	import SendTo from '$lib/components/workbench/SendTo.svelte';
-	import { copyText } from '$lib/utils/clipboard';
+	import SendTo from '#lib/components/workbench/SendTo.svelte';
+	import { copyText } from '#lib/utils/clipboard.ts';
 
 	let {
 		id,

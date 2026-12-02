@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { countLines } from '$lib/workbench/diagnostics';
-	import { formatDuration } from '$lib/workbench/live';
-	import { formatByteSize, utf8ByteLength } from '$lib/utils/input-policy';
+	import { countLines } from '#lib/workbench/diagnostics.ts';
+	import { formatDuration } from '#lib/workbench/live.ts';
+	import { formatByteSize, utf8ByteLength } from '#lib/utils/input-policy.ts';
 
 	type Tone = 'idle' | 'ok' | 'error' | 'warn';
 

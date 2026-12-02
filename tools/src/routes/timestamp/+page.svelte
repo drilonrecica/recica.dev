@@ -1,18 +1,18 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { ParsedTimeResult, TimestampUnit, TimezoneMode } from '$lib/tools/timestamp';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { ParsedTimeResult, TimestampUnit, TimezoneMode } from '#lib/tools/timestamp.ts';
 	import {
 		formatLocalDisplay,
 		parseDateTimeInput,
 		parseTimestampInput,
 		toDateTimeInputValue
-	} from '$lib/tools/timestamp';
-	import { copyText } from '$lib/utils/clipboard';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	} from '#lib/tools/timestamp.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let mode = $state<'timestamp' | 'date'>('timestamp');
 	let timestampInput = $state('');

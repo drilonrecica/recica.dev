@@ -5,17 +5,17 @@
 	import '@fontsource/inter/latin-600.css';
 	import '@fontsource/jetbrains-mono/latin-400.css';
 	import '@fontsource/jetbrains-mono/latin-700.css';
-	import Footer from '$lib/components/layout/Footer.svelte';
-	import Header from '$lib/components/layout/Header.svelte';
-	import SearchPanel from '$lib/components/layout/SearchPanel.svelte';
-	import Shortcuts from '$lib/components/workbench/Shortcuts.svelte';
-	import { searchTools } from '$lib/search/tools';
-	import { theme } from '$lib/theme/theme';
-	import { registerShortcut } from '$lib/workbench/keyboard';
+	import Footer from '#lib/components/layout/Footer.svelte';
+	import Header from '#lib/components/layout/Header.svelte';
+	import SearchPanel from '#lib/components/layout/SearchPanel.svelte';
+	import Shortcuts from '#lib/components/workbench/Shortcuts.svelte';
+	import { searchTools } from '#lib/search/tools.ts';
+	import { theme } from '#lib/theme/theme.ts';
+	import { registerShortcut } from '#lib/workbench/keyboard.ts';
 	import { goto, afterNavigate } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import { page } from '$app/stores';
-	import type { ToolDefinition } from '$lib/types/tool';
+	import { page } from '$app/state';
+	import type { ToolDefinition } from '#lib/types/tool.ts';
 	import { onMount, tick } from 'svelte';
 
 	let { children } = $props();
@@ -77,7 +77,9 @@
 		if (focusTarget && document.contains(focusTarget)) focusTarget.focus();
 	}
 
-	afterNavigate(() => {
+	afterNavigate(({ shallow, type }) => {
+		if (shallow && type === 'goto') return;
+
 		void closeSearch({ restoreFocus: false });
 		shortcutsOpen = false;
 	});
@@ -131,7 +133,7 @@
 <a href="#main-content" class="skip-link">Skip to content</a>
 
 <div inert={modalOpen}>
-	<Header bind:searchButtonEl pathname={$page.url.pathname} {searchOpen} on:search={openSearch} />
+	<Header bind:searchButtonEl pathname={page.url.pathname} {searchOpen} on:search={openSearch} />
 
 	<main id="main-content" class="app-main">
 		{@render children()}

@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { formatColorOutputs, parseColor } from '$lib/tools/color';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { formatColorOutputs, parseColor } from '#lib/tools/color.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state('#0F7A4C');
 	const parsed = $derived(parseColor(input));

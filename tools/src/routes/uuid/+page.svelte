@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { UuidVersion } from '$lib/tools/uuid';
-	import { generateUuidBatch } from '$lib/tools/uuid';
-	import { copyText } from '$lib/utils/clipboard';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { UuidVersion } from '#lib/tools/uuid.ts';
+	import { generateUuidBatch } from '#lib/tools/uuid.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let version = $state<UuidVersion>('v4');
 	let count = $state('5');

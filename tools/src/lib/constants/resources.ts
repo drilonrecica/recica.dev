@@ -1,4 +1,4 @@
-import type { ExternalResource } from '$lib/types/resource';
+import type { ExternalResource } from '#lib/types/resource.ts';
 
 export const resources: ExternalResource[] = [
 	{

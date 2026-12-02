@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generatePassword, validatePasswordOptions } from '$lib/tools/password';
+import { generatePassword, validatePasswordOptions } from '#lib/tools/password.ts';
 
 describe('password tools', () => {
 	it('rejects empty character-set selection', () => {

@@ -4,7 +4,7 @@ import {
 	parseDateTimeInput,
 	parseTimestampInput,
 	toDateTimeInputValue
-} from '$lib/tools/timestamp';
+} from '#lib/tools/timestamp.ts';
 
 describe('timestamp tools', () => {
 	it('detects seconds vs milliseconds', () => {

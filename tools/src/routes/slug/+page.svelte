@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { slugify } from '$lib/tools/slug';
-	import { copyText } from '$lib/utils/clipboard';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { createDebounced } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { slugify } from '#lib/tools/slug.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { createDebounced } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let input = $state('');
 	let output = $state('');

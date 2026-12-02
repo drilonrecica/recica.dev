@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount, type Snippet } from 'svelte';
-	import { page } from '$app/stores';
+	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
-	import { tools } from '$lib/constants/tools';
-	import { SITE_ORIGIN } from '$lib/utils/site-indexing';
-	import { buildBreadcrumbSchema, buildToolSchema } from '$lib/utils/seo';
-	import { prefs } from '$lib/workbench/prefs';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
+	import { tools } from '#lib/constants/tools.ts';
+	import { SITE_ORIGIN } from '#lib/utils/site-indexing.ts';
+	import { buildBreadcrumbSchema, buildToolSchema } from '#lib/utils/seo.ts';
+	import { prefs } from '#lib/workbench/prefs.ts';
 
 	let {
 		title = '',
@@ -30,7 +30,8 @@
 		status?: Snippet;
 	} = $props();
 
-	const currentTool = $derived(tools.find((tool) => tool.route === $page.url.pathname));
+	const currentTool = $derived(tools.find((tool) => tool.route === page.url.pathname));
+
 	const schemas = $derived(
 		currentTool
 			? [
@@ -105,9 +106,8 @@
 						stroke="currentColor"
 						stroke-width="1.6"
 					>
-						<path
-							d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L12 16.8 6.7 19.6l1.1-5.8L3.5 9.7l5.9-.8z"
-						/>
+						<path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1.1 5.8L12 16.8 6.7 19.6l1.1-5.8L3.5 9.7l5.9-.8z"
+						></path>
 					</svg>
 				</button>
 			</div>

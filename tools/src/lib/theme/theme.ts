@@ -1,6 +1,6 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { writable } from 'svelte/store';
-import type { ResolvedTheme, ThemePreference } from '$lib/types/theme';
+import type { ResolvedTheme, ThemePreference } from '#lib/types/theme.ts';
 
 export const THEME_STORAGE_KEY = 'recica-theme';
 const DARK_QUERY = '(prefers-color-scheme: dark)';

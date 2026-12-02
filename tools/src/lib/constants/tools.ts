@@ -1,4 +1,4 @@
-import type { ToolDefinition } from '$lib/types/tool';
+import type { ToolDefinition } from '#lib/types/tool.ts';
 
 const MIB = 1024 * 1024;
 

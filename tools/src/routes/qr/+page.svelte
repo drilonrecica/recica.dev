@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import Button from '$lib/components/ui/Button.svelte';
-	import CopyButton from '$lib/components/ui/CopyButton.svelte';
-	import TextArea from '$lib/components/ui/TextArea.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Toggle from '$lib/components/ui/Toggle.svelte';
+	import { browser } from '$app/env';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import Button from '#lib/components/ui/Button.svelte';
+	import CopyButton from '#lib/components/ui/CopyButton.svelte';
+	import TextArea from '#lib/components/ui/TextArea.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Toggle from '#lib/components/ui/Toggle.svelte';
 	import type {
 		QrBuildResult,
 		QrErrorCorrection,
@@ -13,8 +13,8 @@
 		QrPresetValueMap,
 		QrRenderOptions,
 		QrWifiSecurity
-	} from '$lib/tools/qr';
-	import { buildQrPayload, renderQrCanvas, renderQrSvg } from '$lib/tools/qr';
+	} from '#lib/tools/qr.ts';
+	import { buildQrPayload, renderQrCanvas, renderQrSvg } from '#lib/tools/qr.ts';
 	import { onDestroy, tick } from 'svelte';
 
 	type QrExportSize = 256 | 384 | 512;

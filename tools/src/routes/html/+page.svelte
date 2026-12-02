@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { createHtmlPreviewDocument } from '$lib/tools/html';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { createHtmlPreviewDocument } from '#lib/tools/html.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state(`<main style="font-family: system-ui; padding: 24px;">
 	<h1>Recica Preview</h1>

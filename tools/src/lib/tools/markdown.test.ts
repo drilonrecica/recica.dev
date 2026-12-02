@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { createMarkdownPreviewDocument, renderMarkdown } from '$lib/tools/markdown';
+import { createMarkdownPreviewDocument, renderMarkdown } from '#lib/tools/markdown.ts';
 
 describe('markdown tools', () => {
 	it('renders safe markdown html', () => {

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { DiffToken } from '$lib/tools/diff';
+	import type { DiffToken } from '#lib/tools/diff.ts';
 
 	export let tokens: DiffToken[] = [];
 	export let side: 'left' | 'right' = 'left';

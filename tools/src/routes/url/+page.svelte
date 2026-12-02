@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { UrlAction, UrlMode } from '$lib/tools/url';
-	import { transformUrl } from '$lib/tools/url';
-	import { copyText } from '$lib/utils/clipboard';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { createDebounced, timed } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { UrlAction, UrlMode } from '#lib/tools/url.ts';
+	import { transformUrl } from '#lib/tools/url.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { createDebounced, timed } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let input = $state('https://recica.dev/tools?name=JSON formatter&mode=full url');
 	let output = $state('');

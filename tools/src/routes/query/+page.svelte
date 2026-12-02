@@ -1,14 +1,14 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { buildQueryString, parseQueryString } from '$lib/tools/query';
-	import { copyText } from '$lib/utils/clipboard';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { createDebounced } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { buildQueryString, parseQueryString } from '#lib/tools/query.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { createDebounced } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	type Row = { id: number; key: string; value: string };
 

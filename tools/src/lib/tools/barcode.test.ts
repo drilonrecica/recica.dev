@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generateBarcode } from '$lib/tools/barcode';
+import { generateBarcode } from '#lib/tools/barcode.ts';
 
 describe('barcode tools', () => {
 	it('generates code128 svg', () => {

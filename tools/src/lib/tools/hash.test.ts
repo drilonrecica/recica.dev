@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hashText } from '$lib/tools/hash';
+import { hashText } from '#lib/tools/hash.ts';
 
 describe('hash tools', () => {
 	it('hashes text with sha-256', async () => {

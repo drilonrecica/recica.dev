@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import type { Diagnostic } from '$lib/workbench/diagnostics';
-	import { formatByteSize, utf8ByteLength } from '$lib/utils/input-policy';
+	import type { Diagnostic } from '#lib/workbench/diagnostics.ts';
+	import { formatByteSize, utf8ByteLength } from '#lib/utils/input-policy.ts';
 
 	let {
 		id,

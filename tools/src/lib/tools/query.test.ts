@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildQueryString, parseQueryString } from '$lib/tools/query';
+import { buildQueryString, parseQueryString } from '#lib/tools/query.ts';
 
 describe('query tools', () => {
 	it('parses and rebuilds repeated keys', () => {

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
 </script>
 
 <SeoHead

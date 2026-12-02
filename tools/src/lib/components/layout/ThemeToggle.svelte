@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { theme } from '$lib/theme/theme';
+	import { theme } from '#lib/theme/theme.ts';
 
 	const resolved = theme.resolved;
 </script>

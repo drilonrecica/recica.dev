@@ -1,6 +1,6 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { writable } from 'svelte/store';
-import { tools } from '$lib/constants/tools';
+import { tools } from '#lib/constants/tools.ts';
 
 /**
  * Harmless preferences: favorite and recently used tool IDs.

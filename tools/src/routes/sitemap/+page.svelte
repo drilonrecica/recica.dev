@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { parseSitemapXml } from '$lib/tools/sitemap';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { parseSitemapXml } from '#lib/tools/sitemap.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state(`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

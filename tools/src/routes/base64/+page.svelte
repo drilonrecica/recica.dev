@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { Base64Action } from '$lib/tools/base64';
-	import { decodeBase64, encodeBase64 } from '$lib/tools/base64';
-	import { copyText } from '$lib/utils/clipboard';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { createDebounced, timed } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { Base64Action } from '#lib/tools/base64.ts';
+	import { decodeBase64, encodeBase64 } from '#lib/tools/base64.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { createDebounced, timed } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let input = $state('Recica Tools');
 	let output = $state('');

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import SendTo from '$lib/components/workbench/SendTo.svelte';
-	import { createMarkdownPreviewDocument, renderMarkdown } from '$lib/tools/markdown';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import SendTo from '#lib/components/workbench/SendTo.svelte';
+	import { createMarkdownPreviewDocument, renderMarkdown } from '#lib/tools/markdown.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state('# Recica Lab\n\n- Practical tools\n- Local-first defaults\n- Clean output');
 	const limit = $derived(checkToolInputLimit('markdown', [input]));

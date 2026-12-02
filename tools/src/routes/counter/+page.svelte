@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { countText } from '$lib/tools/counter';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { countText } from '#lib/tools/counter.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state('Recica Tools keeps practical browser utilities local and fast.');
 	const limit = $derived(checkToolInputLimit('counter', [input]));

@@ -56,4 +56,4 @@ export function checkToolInputLimit(toolId: string, values: readonly string[]): 
 
 	return checkInputLimit(values, tool.inputPolicy.maxBytes, `${tool.name} input`);
 }
-import { tools } from '$lib/constants/tools';
+import { tools } from '#lib/constants/tools.ts';

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { createEventDispatcher, tick } from 'svelte';
-	import type { ToolDefinition } from '$lib/types/tool';
+	import type { ToolDefinition } from '#lib/types/tool.ts';
 
 	export let open = false;
 	export let query = '';

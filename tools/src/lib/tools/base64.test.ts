@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { decodeBase64, encodeBase64 } from '$lib/tools/base64';
+import { decodeBase64, encodeBase64 } from '#lib/tools/base64.ts';
 
 describe('base64 tools', () => {
 	it('encodes utf-8 text', () => {

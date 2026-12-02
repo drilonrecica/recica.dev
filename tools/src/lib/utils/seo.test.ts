@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { tools } from '$lib/constants/tools';
+import { tools } from '#lib/constants/tools.ts';
 import {
 	buildBreadcrumbSchema,
 	buildToolListSchema,
 	buildToolSchema,
 	buildWebsiteSchema,
 	serializeJsonLd
-} from '$lib/utils/seo';
+} from '#lib/utils/seo.ts';
 
 describe('seo helpers', () => {
 	it('serializes JSON-LD safely for inline script tags', () => {

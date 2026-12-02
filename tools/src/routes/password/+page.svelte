@@ -1,17 +1,17 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { browser } from '$app/environment';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Toggle from '$lib/components/ui/Toggle.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
+	import { browser } from '$app/env';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Toggle from '#lib/components/ui/Toggle.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
 	import {
 		generatePassword,
 		type PasswordOptions,
 		validatePasswordOptions
-	} from '$lib/tools/password';
-	import { copyText } from '$lib/utils/clipboard';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	} from '#lib/tools/password.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let length = $state(20);
 	let uppercase = $state(true);
@@ -54,7 +54,12 @@
 		return setupToolPage({
 			toolId: 'password',
 			shortcuts: [
-				{ keys: STANDARD_SHORTCUTS.run, label: 'Regenerate', handler: refreshPassword },
+				{
+					keys: STANDARD_SHORTCUTS.run,
+					label: 'Regenerate',
+					handler: refreshPassword
+				},
+
 				{
 					keys: STANDARD_SHORTCUTS.copy,
 					label: 'Copy password',

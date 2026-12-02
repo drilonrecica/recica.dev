@@ -6,7 +6,7 @@ import {
 	PRODUCTION_ORIGIN,
 	publicPageRoutes,
 	resolveSiteOrigin
-} from '$lib/utils/site-indexing';
+} from '#lib/utils/site-indexing.ts';
 
 describe('site indexing helpers', () => {
 	it('uses the fixed production origin when no override is configured', () => {

@@ -1,4 +1,4 @@
-import { tools } from '$lib/constants/tools';
+import { tools } from '#lib/constants/tools.ts';
 
 export const PRODUCTION_ORIGIN = 'https://tools.recica.dev';
 

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import { handoffTargetsFor, stageHandoff } from '$lib/workbench/handoff';
-	import type { ToolRoute } from '$lib/types/tool';
+	import { handoffTargetsFor, stageHandoff } from '#lib/workbench/handoff.ts';
+	import type { ToolRoute } from '#lib/types/tool.ts';
 
 	let {
 		from,

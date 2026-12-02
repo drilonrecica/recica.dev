@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/Button.svelte';
-	import { copyText } from '$lib/utils/clipboard';
+	import Button from '#lib/components/ui/Button.svelte';
+	import { copyText } from '#lib/utils/clipboard.ts';
 
 	export let value = '';
 	export let label = 'Copy';

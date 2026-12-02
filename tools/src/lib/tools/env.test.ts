@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseDotenv } from '$lib/tools/env';
+import { parseDotenv } from '#lib/tools/env.ts';
 
 describe('env tools', () => {
 	it('parses entries, comments, and duplicates', () => {

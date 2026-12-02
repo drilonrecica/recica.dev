@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { countText } from '$lib/tools/counter';
+import { countText } from '#lib/tools/counter.ts';
 
 describe('counter tools', () => {
 	it('counts words, lines, and paragraphs', () => {

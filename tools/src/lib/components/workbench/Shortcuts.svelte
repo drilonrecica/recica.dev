@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { tick } from 'svelte';
-	import { formatChord, listShortcuts, type ShortcutDefinition } from '$lib/workbench/keyboard';
+	import { formatChord, listShortcuts, type ShortcutDefinition } from '#lib/workbench/keyboard.ts';
 
 	let {
 		open = false,

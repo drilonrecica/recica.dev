@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import SendTo from '$lib/components/workbench/SendTo.svelte';
-	import { parseDotenv } from '$lib/tools/env';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import type { Diagnostic } from '$lib/workbench/diagnostics';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import SendTo from '#lib/components/workbench/SendTo.svelte';
+	import { parseDotenv } from '#lib/tools/env.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import type { Diagnostic } from '#lib/workbench/diagnostics.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state(
 		'# App config\nAPI_URL="https://recica.dev"\nDEBUG=true\nAPI_URL=https://duplicate.dev\nBROKEN LINE'

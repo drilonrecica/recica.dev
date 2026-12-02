@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { evaluateRegex } from '$lib/tools/regex';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { evaluateRegex } from '#lib/tools/regex.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let pattern = $state('(json)');
 	let flags = $state('gi');

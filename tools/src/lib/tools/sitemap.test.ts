@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseSitemapXml } from '$lib/tools/sitemap';
+import { parseSitemapXml } from '#lib/tools/sitemap.ts';
 
 describe('sitemap tools', () => {
 	it('extracts loc entries', () => {

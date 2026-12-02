@@ -1,1 +1,1 @@
-export { featuredToolIds, tools } from '$lib/constants/tools';
+export { featuredToolIds, tools } from '#lib/constants/tools.ts';

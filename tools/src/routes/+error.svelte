@@ -1,7 +1,7 @@
 <script lang="ts">
 	/* eslint-disable svelte/valid-prop-names-in-kit-pages */
 	import { resolve } from '$app/paths';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
 
 	export let error: Error | { message?: string };
 	export let status: number;

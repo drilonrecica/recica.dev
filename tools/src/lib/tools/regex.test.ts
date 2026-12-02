@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { evaluateRegex } from '$lib/tools/regex';
+import { evaluateRegex } from '#lib/tools/regex.ts';
 
 describe('regex tools', () => {
 	it('returns matches and replace preview', () => {

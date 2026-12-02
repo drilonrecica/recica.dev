@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatSql, minifySql } from '$lib/tools/sql';
+import { formatSql, minifySql } from '#lib/tools/sql.ts';
 
 describe('sql tools', () => {
 	it('formats sql keywords onto separate lines', () => {

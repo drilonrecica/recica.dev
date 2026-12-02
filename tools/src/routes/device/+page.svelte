@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CopyButton from '$lib/components/ui/CopyButton.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { setupToolPage } from '$lib/workbench/page';
+	import CopyButton from '#lib/components/ui/CopyButton.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { setupToolPage } from '#lib/workbench/page.ts';
 
 	type DeviceInfo = Record<string, string | number | boolean>;
 

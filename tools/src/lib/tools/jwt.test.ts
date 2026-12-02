@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { inspectJwt } from '$lib/tools/jwt';
+import { inspectJwt } from '#lib/tools/jwt.ts';
 
 describe('jwt tools', () => {
 	it('inspects a valid jwt', () => {

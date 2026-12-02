@@ -239,7 +239,8 @@ test('base64 route encodes text and rejects malformed decode input', async ({ pa
 test('slug route generates output and clears to empty state', async ({ page }) => {
 	await page.goto('/slug');
 	await page.getByLabel('Source title').fill('Recica Dév: JSON Validator');
-	await expect(page.getByText('recica-dev-json-validator')).toBeVisible();
+	// The tool's static example also contains this slug, so target the output.
+	await expect(page.locator('#slug-output')).toHaveText('recica-dev-json-validator');
 
 	await page.getByLabel('Source title').fill('');
 	await expect(page.getByText(/enter a title to generate a slug/i)).toBeVisible();

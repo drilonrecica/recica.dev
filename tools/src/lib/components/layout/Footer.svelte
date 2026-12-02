@@ -14,11 +14,16 @@
 			<p class="mt-1">&copy; {year} Drilon Reçica</p>
 		</div>
 		<nav class="footer-links" aria-label="Footer">
-			<a href={resolve('/privacy')}>Privacy</a>
+			<a href={resolve('privacy')}>Privacy</a>
+
 			<a href="https://recica.dev" target="_blank" rel="noreferrer">recica.dev</a>
+
 			<a href="https://labs.recica.dev" target="_blank" rel="noreferrer">Labs</a>
+
 			<a href="https://github.com/drilonrecica" target="_blank" rel="noreferrer">GitHub</a>
+
 			<a href="https://linkedin.com/in/drilonrecica" target="_blank" rel="noreferrer">LinkedIn</a>
+
 			<a href="mailto:drilonrecica.dev@gmail.com">Email</a>
 		</nav>
 	</div>

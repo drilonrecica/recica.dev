@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { convertCase } from '$lib/tools/case';
+import { convertCase } from '#lib/tools/case.ts';
 
 describe('case tools', () => {
 	it('converts mixed input into multiple cases', () => {

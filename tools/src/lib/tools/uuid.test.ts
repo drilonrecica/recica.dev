@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generateUuid, generateUuidBatch } from '$lib/tools/uuid';
+import { generateUuid, generateUuidBatch } from '#lib/tools/uuid.ts';
 
 describe('uuid tools', () => {
 	it('generates a v4 uuid', () => {

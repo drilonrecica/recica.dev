@@ -33,8 +33,9 @@
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.65.2",
-		"@sveltejs/adapter-static": "3.0.10",
-		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/load-config": "^0.2.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^24.19.4",
@@ -60,5 +61,9 @@
 		"@fontsource/jetbrains-mono": "^5.3.0",
 		"diff": "^9.0.0",
 		"qrcode": "^1.5.4"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.ts",
+		"#lib/*": "./src/lib/*"
 	}
 }

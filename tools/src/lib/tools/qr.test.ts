@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildQrPayload, renderQrSvg } from '$lib/tools/qr';
+import { buildQrPayload, renderQrSvg } from '#lib/tools/qr.ts';
 
 describe('qr tools', () => {
 	it('builds a text payload', () => {

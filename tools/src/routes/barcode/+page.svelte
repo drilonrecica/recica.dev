@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { browser } from '$app/environment';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import TextInput from '$lib/components/ui/TextInput.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { BarcodeFormat } from '$lib/tools/barcode';
-	import { generateBarcode } from '$lib/tools/barcode';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import { browser } from '$app/env';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import TextInput from '#lib/components/ui/TextInput.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { BarcodeFormat } from '#lib/tools/barcode.ts';
+	import { generateBarcode } from '#lib/tools/barcode.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	const formats: Array<[BarcodeFormat, string]> = [
 		['code128', 'Code 128'],

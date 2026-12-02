@@ -1,26 +1,42 @@
 <script lang="ts">
-	import { page } from '$app/stores';
-	import { INDEXING_ENABLED, SITE_ORIGIN } from '$lib/utils/site-indexing';
-	import { defaultSocialImagePath, serializeJsonLd, siteName } from '$lib/utils/seo';
+	import { page } from '$app/state';
+	import { INDEXING_ENABLED, SITE_ORIGIN } from '#lib/utils/site-indexing.ts';
+	import { defaultSocialImagePath, serializeJsonLd, siteName } from '#lib/utils/seo.ts';
 
-	export let title = '';
-	export let description = '';
-	export let path = '';
-	export let type = 'website';
-	export let imagePath = defaultSocialImagePath;
-	export let imageAlt = `${siteName} social preview`;
-	export let keywords: string[] = [];
-	export let noindex = false;
-	export let robots = 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1';
-	export let schemas: unknown[] = [];
-	export let omitCanonical = false;
+	let {
+		title = '',
+		description = '',
+		path = '',
+		type = 'website',
+		imagePath = defaultSocialImagePath,
+		imageAlt = `${siteName} social preview`,
+		keywords = [],
+		noindex = false,
+		robots = 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1',
+		schemas = [],
+		omitCanonical = false
+	}: {
+		title?: string;
+		description?: string;
+		path?: string;
+		type?: string;
+		imagePath?: string;
+		imageAlt?: string;
+		keywords?: string[];
+		noindex?: boolean;
+		robots?: string;
+		schemas?: unknown[];
+		omitCanonical?: boolean;
+	} = $props();
 
-	$: canonicalUrl = new URL(path || $page.url.pathname, SITE_ORIGIN).toString();
-	$: imageUrl = imagePath ? new URL(imagePath, SITE_ORIGIN).toString() : '';
-	$: fullTitle = title ? `${title} • ${siteName}` : siteName;
-	$: socialTitle = title || siteName;
-	$: resolvedRobots = noindex || !INDEXING_ENABLED ? 'noindex, nofollow, noarchive' : robots;
-	$: serializedSchemas = schemas.map((schema) => serializeJsonLd(schema));
+	const canonicalUrl = $derived(new URL(path || page.url.pathname, SITE_ORIGIN).toString());
+	const imageUrl = $derived(imagePath ? new URL(imagePath, SITE_ORIGIN).toString() : '');
+	const fullTitle = $derived(title ? `${title} • ${siteName}` : siteName);
+	const socialTitle = $derived(title || siteName);
+	const resolvedRobots = $derived(
+		noindex || !INDEXING_ENABLED ? 'noindex, nofollow, noarchive' : robots
+	);
+	const serializedSchemas = $derived(schemas.map((schema) => serializeJsonLd(schema)));
 </script>
 
 <svelte:head>

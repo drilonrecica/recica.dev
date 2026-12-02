@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatColorOutputs, parseColor } from '$lib/tools/color';
+import { formatColorOutputs, parseColor } from '#lib/tools/color.ts';
 
 describe('color tools', () => {
 	it('parses hex and formats outputs', () => {

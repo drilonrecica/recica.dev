@@ -1,5 +1,5 @@
 import type { RequestHandler } from './$types';
-import { buildSitemapXml, SITE_ORIGIN } from '$lib/utils/site-indexing';
+import { buildSitemapXml, SITE_ORIGIN } from '#lib/utils/site-indexing.ts';
 
 export const prerender = true;
 

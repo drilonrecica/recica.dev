@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { tools } from '$lib/constants/tools';
+import { tools } from '#lib/constants/tools.ts';
 
 describe('tool registry contracts', () => {
 	it('assigns a unique sequential switchboard number to every tool', () => {

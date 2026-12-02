@@ -2,24 +2,24 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import SeoHead from '$lib/components/seo/SeoHead.svelte';
-	import Toggle from '$lib/components/ui/Toggle.svelte';
-	import { resources } from '$lib/constants/resources';
-	import { tools } from '$lib/constants/tools';
-	import { searchTools } from '$lib/search/tools';
-	import type { ToolDefinition } from '$lib/types/tool';
-	import { SITE_ORIGIN } from '$lib/utils/site-indexing';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import SeoHead from '#lib/components/seo/SeoHead.svelte';
+	import Toggle from '#lib/components/ui/Toggle.svelte';
+	import { resources } from '#lib/constants/resources.ts';
+	import { tools } from '#lib/constants/tools.ts';
+	import { searchTools } from '#lib/search/tools.ts';
+	import type { ToolDefinition } from '#lib/types/tool.ts';
+	import { SITE_ORIGIN } from '#lib/utils/site-indexing.ts';
 	import {
 		buildCollectionPageSchema,
 		buildOrganizationSchema,
 		buildToolListSchema,
 		buildWebsiteSchema
-	} from '$lib/utils/seo';
-	import { detectContent, type Detection } from '$lib/workbench/detect';
-	import { stageHandoff } from '$lib/workbench/handoff';
-	import { createDebounced } from '$lib/workbench/live';
-	import { prefs } from '$lib/workbench/prefs';
+	} from '#lib/utils/seo.ts';
+	import { detectContent, type Detection } from '#lib/workbench/detect.ts';
+	import { stageHandoff } from '#lib/workbench/handoff.ts';
+	import { createDebounced } from '#lib/workbench/live.ts';
+	import { prefs } from '#lib/workbench/prefs.ts';
 
 	const homeDescription =
 		'Privacy-first browser tools for JSON formatting, QR code generation, regex testing, Base64 encoding, URL inspection, timestamps, hashing, SQL work, and more. Runs locally with no accounts or uploads.';

@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import DiffTokens from '$lib/components/tools/DiffTokens.svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { buildDiffModel, type DiffLine } from '$lib/tools/diff';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import { createDebounced, timed } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	import DiffTokens from '#lib/components/tools/DiffTokens.svelte';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { buildDiffModel, type DiffLine } from '#lib/tools/diff.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import { createDebounced, timed } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	let leftText = $state('');
 	let rightText = $state('');

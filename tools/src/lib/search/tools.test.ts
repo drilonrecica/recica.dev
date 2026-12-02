@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { tools } from '$lib/constants/tools';
-import { searchTools } from '$lib/search/tools';
+import { tools } from '#lib/constants/tools.ts';
+import { searchTools } from '#lib/search/tools.ts';
 
 describe('tool search', () => {
 	it('returns the catalog unchanged for an empty query', () => {

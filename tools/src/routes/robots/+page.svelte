@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import { parseRobotsTxt } from '$lib/tools/robots';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
-	import type { Diagnostic } from '$lib/workbench/diagnostics';
-	import { setupToolPage, STANDARD_SHORTCUTS } from '$lib/workbench/page';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import { parseRobotsTxt } from '#lib/tools/robots.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
+	import type { Diagnostic } from '#lib/workbench/diagnostics.ts';
+	import { setupToolPage, STANDARD_SHORTCUTS } from '#lib/workbench/page.ts';
 
 	let input = $state(
 		'User-agent: *\nDisallow: /admin\nSitemap: https://recica.dev/sitemap.xml\nBad line'

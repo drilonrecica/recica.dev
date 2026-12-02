@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import CodeField from '$lib/components/workbench/CodeField.svelte';
-	import OutputPane from '$lib/components/workbench/OutputPane.svelte';
-	import StatusLine from '$lib/components/workbench/StatusLine.svelte';
-	import Workbench from '$lib/components/workbench/Workbench.svelte';
-	import type { JsonErrorDetails } from '$lib/tools/json';
-	import { extractJsonError, formatJson, minifyJson, validateJson } from '$lib/tools/json';
-	import { copyText } from '$lib/utils/clipboard';
-	import { checkToolInputLimit } from '$lib/utils/input-policy';
+	import CodeField from '#lib/components/workbench/CodeField.svelte';
+	import OutputPane from '#lib/components/workbench/OutputPane.svelte';
+	import StatusLine from '#lib/components/workbench/StatusLine.svelte';
+	import Workbench from '#lib/components/workbench/Workbench.svelte';
+	import type { JsonErrorDetails } from '#lib/tools/json.ts';
+	import { extractJsonError, formatJson, minifyJson, validateJson } from '#lib/tools/json.ts';
+	import { copyText } from '#lib/utils/clipboard.ts';
+	import { checkToolInputLimit } from '#lib/utils/input-policy.ts';
 	import {
 		diagnosticFromParts,
 		positionFromIndex,
 		type Diagnostic
-	} from '$lib/workbench/diagnostics';
-	import { findJsonErrorPosition } from '$lib/workbench/json-position';
-	import { createDebounced, timed } from '$lib/workbench/live';
-	import { STANDARD_SHORTCUTS, setupToolPage } from '$lib/workbench/page';
+	} from '#lib/workbench/diagnostics.ts';
+	import { findJsonErrorPosition } from '#lib/workbench/json-position.ts';
+	import { createDebounced, timed } from '#lib/workbench/live.ts';
+	import { STANDARD_SHORTCUTS, setupToolPage } from '#lib/workbench/page.ts';
 
 	type Mode = 'format' | 'minify';
 	type Tone = 'idle' | 'ok' | 'error';

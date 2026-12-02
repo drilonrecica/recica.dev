@@ -4,7 +4,7 @@ import {
 	checkToolInputLimit,
 	formatByteSize,
 	utf8ByteLength
-} from '$lib/utils/input-policy';
+} from '#lib/utils/input-policy.ts';
 
 describe('input policy helpers', () => {
 	it('measures UTF-8 bytes rather than JavaScript string length', () => {

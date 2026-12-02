@@ -1,19 +1,22 @@
-/// <reference lib="webworker" />
-
-import { build, files, prerendered, version } from '$service-worker';
+import { version } from '$app/env';
+import { assets, immutable, prerendered } from '$app/manifest';
+import { self as worker } from '$app/service-worker';
 import {
 	CACHE_PREFIX,
 	classifyCacheRequest,
 	getObsoleteCacheNames,
 	selectPublicDocuments
-} from '$lib/offline/cache-policy';
+} from '#lib/offline/cache-policy.ts';
 
-const worker = self as unknown as ServiceWorkerGlobalScope;
+// Manifest paths are relative to the base path; the cache policy matches
+// absolute pathnames, so resolve them against the worker's scope.
+const toPathname = ({ path }: { path: string }) =>
+	new URL(path, worker.registration.scope).pathname;
 const assetCacheName = `${CACHE_PREFIX}assets-${version}`;
 const documentCacheName = `${CACHE_PREFIX}documents-${version}`;
 const currentCacheNames = new Set([assetCacheName, documentCacheName]);
-const assetPaths = new Set([...build, ...files]);
-const documentPaths = new Set(selectPublicDocuments(prerendered));
+const assetPaths = new Set([...immutable, ...assets].map(toPathname));
+const documentPaths = new Set(selectPublicDocuments(prerendered.map(toPathname)));
 
 function canStore(response: Response): boolean {
 	return response.ok && response.type !== 'opaque';
@@ -21,7 +24,10 @@ function canStore(response: Response): boolean {
 
 async function cacheFirst(request: Request): Promise<Response> {
 	const cache = await caches.open(assetCacheName);
-	const cached = await cache.match(request);
+	// Assets are same-origin and immutable. Module scripts are requested with an
+	// Origin header that install-time entries lack, so `Vary: Origin` must not
+	// stop a match.
+	const cached = await cache.match(request, { ignoreVary: true });
 	if (cached) {
 		return cached;
 	}

@@ -1,4 +1,4 @@
-import type { ToolDefinition } from '$lib/types/tool';
+import type { ToolDefinition } from '#lib/types/tool.ts';
 
 export const siteName = 'Recica Tools';
 export const siteTagline = 'Practical tools, built in the Recica Lab.';

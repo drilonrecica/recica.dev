@@ -1,4 +1,4 @@
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 export async function copyText(text: string) {
 	if (!browser || !text) return false;

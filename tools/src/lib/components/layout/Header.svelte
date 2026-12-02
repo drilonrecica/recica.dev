@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import ThemeToggle from '$lib/components/layout/ThemeToggle.svelte';
+	import ThemeToggle from '#lib/components/layout/ThemeToggle.svelte';
 	import { createEventDispatcher } from 'svelte';
 
 	export let pathname = '/';
@@ -29,7 +29,7 @@
 				Tools
 			</a>
 			<a
-				href={resolve('/privacy')}
+				href={resolve('privacy')}
 				class="app-nav__link hidden sm:inline-flex"
 				aria-current={pathname === '/privacy' ? 'page' : undefined}
 			>

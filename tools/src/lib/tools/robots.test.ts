@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseRobotsTxt } from '$lib/tools/robots';
+import { parseRobotsTxt } from '#lib/tools/robots.ts';
 
 describe('robots tools', () => {
 	it('parses directives and comments', () => {
