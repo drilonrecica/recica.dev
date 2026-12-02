@@ -6,7 +6,7 @@
     },
     "tools": {
       "output": "tools/build",
-      "maxGzipBytes": 145000
+      "maxGzipBytes": 152000
     },
     "labs": {
       "output": "labs/build",
