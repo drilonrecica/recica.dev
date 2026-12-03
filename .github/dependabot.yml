@@ -71,6 +71,9 @@ updates:
       # Stay on even (LTS) Node majors.
       - dependency-name: node
         versions: ["25.x", "27.x", "29.x"]
+      # Stay on the nginx stable branch (even minor); odd minors are mainline.
+      - dependency-name: nginx/nginx-unprivileged
+        versions: ["1.31.x", "1.33.x", "1.35.x"]
 
   - package-ecosystem: docker
     directory: /labs
@@ -83,3 +86,6 @@ updates:
       # Stay on even (LTS) Node majors.
       - dependency-name: node
         versions: ["25.x", "27.x", "29.x"]
+      # Stay on the nginx stable branch (even minor); odd minors are mainline.
+      - dependency-name: nginx/nginx-unprivileged
+        versions: ["1.31.x", "1.33.x", "1.35.x"]
