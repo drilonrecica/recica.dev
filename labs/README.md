@@ -327,8 +327,8 @@ Install and run the app from the `labs/` directory.
 
 Requirements:
 
-- Node.js 24 LTS
-- pnpm 11.18.0
+- Node.js 26 LTS
+- pnpm 11.29.0
 
 ```bash
 cd labs

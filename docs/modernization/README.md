@@ -41,7 +41,7 @@ Review existing repository instructions before overwriting a future `AGENTS.md`.
 
 ## Important refinement
 
-All three JavaScript applications should standardize on Node 24 LTS and pnpm 11, but they should retain independent lockfiles and app-specific build contexts.
+All three JavaScript applications should standardize on Node 26 LTS and pnpm 11, but they should retain independent lockfiles and app-specific build contexts.
 
 A root pnpm workspace was deliberately rejected for this modernization because the apps:
 

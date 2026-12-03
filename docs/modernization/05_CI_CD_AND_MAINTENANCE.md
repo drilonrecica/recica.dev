@@ -63,7 +63,7 @@ Use path-aware jobs for:
 Per-app steps:
 
 1. checkout
-2. setup Node 24
+2. setup Node 26
 3. setup pinned pnpm 11
 4. restore pnpm cache
 5. `pnpm --dir <app> install --frozen-lockfile`

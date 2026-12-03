@@ -79,7 +79,7 @@ from that host; while the variable is unset the site ships no script at all.
 | Sitemap         | `@astrojs/sitemap`                                    |
 | Social images   | `public/og/*.png` rendered by `scripts/render-og.mjs` |
 | Tests           | Playwright and axe-core                               |
-| Package manager | `pnpm@11.18.0` with an independent lockfile           |
+| Package manager | `pnpm@11.29.0` with an independent lockfile           |
 
 There is no backend, database, authentication layer, CMS, client framework, or
 application server. Astro emits the complete publication into `dist/`.
@@ -112,8 +112,8 @@ aligned without creating a shared runtime abstraction.
 
 Requirements:
 
-- Node.js 24 LTS
-- pnpm 11.18.0
+- Node.js 26 LTS
+- pnpm 11.29.0
 
 ```bash
 pnpm install --frozen-lockfile
@@ -150,7 +150,7 @@ Recica remains a separate Coolify resource, now built from `recica/Dockerfile`:
   available at build time: Astro reads them during `astro build`
 - keep `https://recica.dev` as the canonical production origin
 
-The image builds with Node 24 and the pinned pnpm release, then copies `dist/`
+The image builds with Node 26 and the pinned pnpm release, then copies `dist/`
 into `caddy:2-alpine`. No Node process runs after the build. Cloudflare and
 Coolify remain the authoritative production infrastructure layers.
 

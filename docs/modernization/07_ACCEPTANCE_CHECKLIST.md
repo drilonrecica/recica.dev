@@ -22,7 +22,7 @@ See [`final/2026-07-29.md`](./final/2026-07-29.md) for evidence and handoff.
 
 ## B. Toolchain
 
-- [x] All three apps use Node 24 LTS for builds and CI.
+- [x] All three apps use Node 26 LTS for builds and CI.
 - [x] All three apps pin the same exact stable pnpm 11 version.
 - [x] `recica/package-lock.json` is removed.
 - [x] `recica/pnpm-lock.yaml` exists.

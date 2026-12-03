@@ -426,8 +426,8 @@ behavior.
 
 ### Requirements
 
-- Node.js 24 LTS
-- pnpm 11.18.0
+- Node.js 26 LTS
+- pnpm 11.29.0
 
 ### Install
 
@@ -518,10 +518,10 @@ There is no forced install prompt.
 
 ### Docker deployment
 
-The provided [`Dockerfile`](./Dockerfile) uses a Node 24 build stage and an
+The provided [`Dockerfile`](./Dockerfile) uses a Node 26 build stage and an
 unprivileged Nginx runtime:
 
-1. activate the pinned pnpm release
+1. install the pinned pnpm release
 2. install with `pnpm --frozen-lockfile`
 3. generate the strict static site
 4. copy only `build/` and the Nginx configuration into the runtime image

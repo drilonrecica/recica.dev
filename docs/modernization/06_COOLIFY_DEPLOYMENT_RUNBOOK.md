@@ -145,12 +145,12 @@ No runtime environment variables should be required.
 This is a design reference, not a substitute for validating current image versions and repository paths.
 
 ```dockerfile
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 
-RUN corepack enable
+RUN npm install --global pnpm@11.29.0
 WORKDIR /app
 
 COPY package.json pnpm-lock.yaml ./

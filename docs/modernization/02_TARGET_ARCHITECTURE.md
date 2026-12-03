@@ -98,7 +98,7 @@ Keep:
 - publish directory: `dist`
 - production domain: `https://recica.dev`
 
-Set the Coolify build environment to Node 24 LTS.
+Set the Coolify build environment to Node 26 LTS.
 
 ### Canonical and preview behavior
 
@@ -219,7 +219,7 @@ Recommended sitemap content:
 
 Use a two-stage Dockerfile:
 
-1. Node 24 LTS builder
+1. Node 26 LTS builder
 2. unprivileged static web-server runtime
 
 The runtime image must contain:
@@ -480,9 +480,9 @@ Each app's `package.json` should include:
 
 ```json
 {
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@11.29.0",
   "engines": {
-    "node": ">=24 <25",
+    "node": ">=26",
     "pnpm": ">=11 <12"
   }
 }

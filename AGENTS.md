@@ -107,8 +107,8 @@ The correct optimization is **removing unnecessary application servers**, not re
 
 ## 3. Toolchain decisions
 
-- Use Node.js 24 LTS for development, CI, and build stages.
-- Use the latest stable pnpm 11 release selected and pinned by the repository. At the time this plan was authored, the latest stable release was `pnpm@11.17.0`.
+- Use Node.js 26 LTS for development, CI, and build stages.
+- Use the latest stable pnpm 11 release selected and pinned by the repository (currently `pnpm@11.29.0`). Node 26 ships without Corepack, so Dockerfiles install the pinned pnpm with `npm install --global`.
 - All three JavaScript applications must use pnpm.
 - Keep independent lockfiles and independent build contexts in `recica/`, `tools/`, and `labs/`.
 - Do **not** create a root pnpm workspace during this modernization.

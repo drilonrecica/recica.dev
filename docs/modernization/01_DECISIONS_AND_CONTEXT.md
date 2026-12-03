@@ -183,7 +183,7 @@ Reasoning:
 
 Decision:
 
-- use Node 24 LTS for all development, CI, and build stages
+- use Node 26 LTS for all development, CI, and build stages
 - use pinned pnpm 11 in all three apps
 - convert `recica` from npm to pnpm
 - retain per-app `pnpm-lock.yaml` files
