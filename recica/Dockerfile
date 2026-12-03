@@ -4,11 +4,11 @@
 # Final image contains only Caddy and the built files: no Node runtime.
 # The build context is this directory (recica/), not the monorepo root.
 
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 ENV CI=true
-# pnpm version comes from the packageManager field in package.json.
-RUN corepack enable
+# Node 26 ships without Corepack: install the pnpm pinned in packageManager.
+RUN npm install --global pnpm@11.29.0
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
 COPY . .

@@ -1,4 +1,4 @@
-FROM node:24-alpine@sha256:a0b9bf06e4e6193cf7a0f58816cc935ff8c2a908f81e6f1a95432d679c54fbfd AS build
+FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS build
 ARG PUBLIC_SITE_URL=https://labs.recica.dev
 ARG PUBLIC_INDEXING_ENABLED=false
 ENV PNPM_HOME="/pnpm"
@@ -7,7 +7,8 @@ ENV PUBLIC_SITE_URL="$PUBLIC_SITE_URL"
 ENV PUBLIC_INDEXING_ENABLED="$PUBLIC_INDEXING_ENABLED"
 WORKDIR /app
 
-RUN corepack enable && corepack prepare pnpm@11.18.0 --activate
+# Node 26 ships without Corepack: install the pnpm pinned in packageManager.
+RUN npm install --global pnpm@11.29.0
 
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
@@ -15,7 +16,7 @@ RUN pnpm install --frozen-lockfile
 COPY . .
 RUN pnpm run build
 
-FROM ghcr.io/nginx/nginx-unprivileged:1.30.4-alpine3.24@sha256:44e36330f74d4f3a1d4e222acca9e23b401fb87811a7597024502bb759c4dd49 AS runtime
+FROM ghcr.io/nginx/nginx-unprivileged:1.30.8-alpine3.24@sha256:00dd7b9d89a7683b2681184cbaa9535aa98d93d3a138ddd9ad323a16f000e35c AS runtime
 
 COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY nginx/security-headers.conf /etc/nginx/security-headers.conf

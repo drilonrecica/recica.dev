@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "author": "Drilon Recica",
   "license": "UNLICENSED",
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@11.29.0",
   "engines": {
-    "node": ">=24 <25",
+    "node": ">=26",
     "pnpm": ">=11 <12"
   },
   "scripts": {
@@ -23,20 +23,20 @@
     "og": "node scripts/render-og.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/inter": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "prettier": "^3.10.1",
-    "prettier-plugin-astro": "^0.14.1",
-    "sharp": "0.35.5",
+    "prettier-plugin-astro": "^1.1.2",
+    "sharp": "0.35.6",
     "typescript": "^6.0.3"
   }
 }
